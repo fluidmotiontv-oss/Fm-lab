@@ -1,0 +1,7 @@
+{
+  "name": "Fluid Motion Lab",
+  "description": "Sovereign Creator Hub integrating Fluid Motion Clock, Sovereign ISP Network, Enigma Cipher Engine, and Beat Studio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
